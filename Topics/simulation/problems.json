@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-27T13:22:25.220Z",
+  "updatedAt": "2026-12-27T13:25:10.230Z",
   "problems": [
+    {
+      "frontendId": "1920",
+      "title": "Build Array from Permutation",
+      "slug": "build-array-from-permutation",
+      "problemName": "1920-build-array-from-permutation",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/build-array-from-permutation/",
+      "folderPath": "1920-build-array-from-permutation/",
+      "readmePath": "1920-build-array-from-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1920-build-array-from-permutation.java",
+          "path": "1920-build-array-from-permutation/1920-build-array-from-permutation.java",
+          "sha": "bc0a29ed7b9277a638c9180c559b8fb9445d5df4",
+          "lastSyncedAt": "2026-12-27T13:25:10.230Z"
+        }
+      ]
+    },
     {
       "frontendId": "3894",
       "title": "Traffic Signal Color",
