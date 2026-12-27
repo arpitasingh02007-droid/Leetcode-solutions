@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-27T13:21:20.797Z",
+  "updatedAt": "2026-12-27T13:21:49.083Z",
   "problems": [
     {
       "frontendId": "121",
@@ -24,6 +24,26 @@
           "path": "0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.cpp",
           "sha": "fb478954e9eeb734fa011ba71c64d85790be5a13",
           "lastSyncedAt": "2026-12-27T13:21:20.797Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "0169-majority-element/",
+      "readmePath": "0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0169-majority-element.cpp",
+          "path": "0169-majority-element/0169-majority-element.cpp",
+          "sha": "8c15003d16e29c2cc6d4aaac81be60c0c39ab633",
+          "lastSyncedAt": "2026-12-27T13:21:49.083Z"
         }
       ]
     }
