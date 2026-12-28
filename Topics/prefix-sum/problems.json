@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-27T17:15:48.829Z",
+  "updatedAt": "2026-12-28T06:51:28.816Z",
   "problems": [
     {
       "frontendId": "1732",
@@ -23,7 +23,7 @@
           "filename": "1732-find-the-highest-altitude.cpp",
           "path": "1732-find-the-highest-altitude/1732-find-the-highest-altitude.cpp",
           "sha": "b079f44d47c59bedb124e9f0941c2a2fc3b826b2",
-          "lastSyncedAt": "2026-12-27T17:15:48.829Z"
+          "lastSyncedAt": "2026-12-28T06:51:28.816Z"
         }
       ]
     }
