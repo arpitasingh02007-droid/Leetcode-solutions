@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 18 | 16 | 2 | 0 |
+| 20 | 16 | 4 | 0 |
 
 ## Activity
 
@@ -19,37 +19,37 @@ Contains topicwise list of solved problems.
 | 2026-12-26 | 7 |
 | 2026-12-27 | 7 |
 | 2026-12-28 | 1 |
-| 2026-12-30 | 1 |
+| 2026-12-30 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 17 | 94% |
-| Two Pointers | 7 | 39% |
-| Sorting | 5 | 28% |
-| Hash Table | 3 | 17% |
-| Divide and Conquer | 2 | 11% |
-| Dynamic Programming | 2 | 11% |
-| Math | 2 | 11% |
-| Prefix Sum | 2 | 11% |
-| Bit Manipulation | 1 | 6% |
-| Boyer–Moore Majority Vote Algorithm | 1 | 6% |
+| Array | 19 | 95% |
+| Two Pointers | 7 | 35% |
+| Sorting | 5 | 25% |
+| Dynamic Programming | 3 | 15% |
+| Hash Table | 3 | 15% |
+| Prefix Sum | 3 | 15% |
+| Divide and Conquer | 2 | 10% |
+| Math | 2 | 10% |
+| Bit Manipulation | 1 | 5% |
+| Boyer–Moore Majority Vote Algorithm | 1 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 18 |
+| [Array](Topics/array/) | 20 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Counting](Topics/counting/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 2 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Hash Table](Topics/hash-table/) | 3 |
 | [Math](Topics/math/) | 2 |
 | [Matrix](Topics/matrix/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 2 |
+| [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sorting](Topics/sorting/) | 5 |
 | [String](Topics/string/) | 1 |
