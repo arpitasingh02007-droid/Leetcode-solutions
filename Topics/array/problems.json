@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-28T13:06:11.144Z",
+  "updatedAt": "2026-12-30T14:40:42.108Z",
   "problems": [
     {
       "frontendId": "1",
@@ -224,6 +224,26 @@
           "path": "0283-move-zeroes/0283-move-zeroes.cpp",
           "sha": "ae90ae630c961d449719f650419d1b0e0c01e4b8",
           "lastSyncedAt": "2026-12-27T13:24:19.782Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "724",
+      "title": "Find Pivot Index",
+      "slug": "find-pivot-index",
+      "problemName": "0724-find-pivot-index",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-pivot-index/",
+      "folderPath": "0724-find-pivot-index/",
+      "readmePath": "0724-find-pivot-index/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0724-find-pivot-index.cpp",
+          "path": "0724-find-pivot-index/0724-find-pivot-index.cpp",
+          "sha": "d13e42bdee53ff115ecc36605b7c76f82a3651c6",
+          "lastSyncedAt": "2026-12-30T14:40:42.108Z"
         }
       ]
     },
